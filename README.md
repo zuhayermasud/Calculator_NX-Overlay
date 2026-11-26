@@ -7,7 +7,7 @@ An updated **Nintendo Switch Tesla / Ultrahand Overlay** fork of [Calculator_NX]
 ## Installation
 1. Download `ovl-Calculator_NX.ovl` from the [Releases](../../releases) page.
 2. Copy `ovl-Calculator_NX.ovl` to `/switch/.overlays/` on your Switch SD card.
-3. Open **Ultrahand Overlay** (or Tesla Menu) and select **Calculator_NX**.
+3. Open **Ultrahand Overlay** and select **Calculator_NX**.
 
 ## Building from Source
 
