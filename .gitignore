@@ -1,0 +1,8 @@
+overlay/build/*
+*.elf
+*.nacp
+*.nro
+*.ovl
+*.map
+.DS_Store
+.vscode/*
